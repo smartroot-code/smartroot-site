@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X, ArrowRight, PhoneCall } from "lucide-react";
 import { NAVIGATION_LINKS } from "@/lib/constants";
 import { Button } from "@/components/ui/button";
@@ -11,6 +12,7 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("");
+  const solid = usePathname() !== "/";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -21,7 +23,7 @@ export default function Header() {
       }
 
       // Track active section
-      const sections = NAVIGATION_LINKS.map((link) => link.href.substring(1));
+      const sections = NAVIGATION_LINKS.map((link) => link.href.substring(2));
       const current = sections.find((section) => {
         const el = document.getElementById(section);
         if (el) {
@@ -40,7 +42,7 @@ export default function Header() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
+        scrolled || solid
           ? "bg-[#0B2545]/95 backdrop-blur-md shadow-md border-b border-white/10 py-3.5"
           : "bg-[#0B2545]/90 md:bg-transparent md:backdrop-blur-none py-5"
       }`}
@@ -49,7 +51,7 @@ export default function Header() {
         <div className="flex items-center justify-between">
           {/* Logo Area */}
           <Link
-            href="#hero"
+            href="/#hero"
             className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg"
             aria-label="SmartRoot Início"
           >
@@ -67,7 +69,7 @@ export default function Header() {
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Menu principal">
             {NAVIGATION_LINKS.map((link) => {
-              const isActive = activeSection === link.href.substring(1);
+              const isActive = activeSection === link.href.substring(2);
               return (
                 <Link
                   key={link.href}
@@ -92,7 +94,7 @@ export default function Header() {
               size="default"
               className="group shadow-sm hover:shadow-md transition-all font-semibold"
             >
-              <Link href="#contato">
+              <Link href="/#contato">
                 <span>Fale com um Especialista</span>
                 <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
@@ -107,7 +109,7 @@ export default function Header() {
               size="sm"
               className="sm:hidden text-xs font-semibold px-2.5 h-8"
             >
-              <Link href="#contato">
+              <Link href="/#contato">
                 <PhoneCall className="h-3.5 w-3.5 mr-1" />
                 Contato
               </Link>
@@ -147,7 +149,7 @@ export default function Header() {
                 className="w-full justify-center h-12 text-base font-semibold"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                <Link href="#contato">
+                <Link href="/#contato">
                   Fale com um Especialista
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>

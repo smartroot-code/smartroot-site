@@ -1,5 +1,4 @@
 "use client";
-
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -19,40 +18,35 @@ import {
   NAVIGATION_LINKS,
   SOCIAL_LINKS,
 } from "@/lib/constants";
-
 const socialIcons: Record<string, React.ElementType> = {
   Linkedin,
   Instagram,
   Youtube,
   Github,
 };
-
 export default function Footer() {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
-
   const footerSolutions = [
-    { label: "SmartMoodle (Integração ERP)", href: "#produtos" },
-    { label: "Selecion and Payment (Plugin Moodle)", href: "#produtos" },
-    { label: "SmartNonStop (Alta Disponibilidade)", href: "#produtos" },
-    { label: "Design de Circuitos PCB & Hardware", href: "#produtos" },
-    { label: "Firmware Embarcado & IoT", href: "#produtos" },
-    { label: "Plataformas SaaS & Software", href: "#produtos" },
+    { label: "SmartMoodle (Integração ERP)", href: "/#produtos" },
+    { label: "Selection and Payment (Plugin Moodle)", href: "/#produtos" },
+    { label: "SmartNonStop (Alta Disponibilidade)", href: "/#produtos" },
+    { label: "Design de Circuitos PCB & Hardware", href: "/#produtos" },
+    { label: "Firmware Embarcado & IoT", href: "/#produtos" },
+    { label: "Plataformas SaaS & Software", href: "/#produtos" },
   ];
-
   return (
     <footer className="bg-slate-950 text-white border-t border-slate-900 relative overflow-hidden">
       {/* Background Accent Gradients */}
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl pointer-events-none" />
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12 relative z-10">
         {/* Main Footer Columns */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-14 border-b border-slate-800">
           {/* Column 1: Brand & Overview (Col 1-4) */}
           <div className="lg:col-span-4 space-y-5">
-            <Link href="#hero" className="inline-block">
+            <Link href="/#hero" className="inline-block">
               <div className="relative w-48 sm:w-56 h-12">
                 <Image
                   src="/images/logo/smartroot-logo-white.png"
@@ -62,11 +56,9 @@ export default function Footer() {
                 />
               </div>
             </Link>
-
             <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
               Tecnologia, inovação e soluções inteligentes para conectar pessoas, ambientes e ideias com engenharia de alto padrão.
             </p>
-
             {/* Social Icons */}
             <div className="flex items-center gap-3 pt-2">
               {SOCIAL_LINKS.map((item) => {
@@ -86,7 +78,6 @@ export default function Footer() {
               })}
             </div>
           </div>
-
           {/* Column 2: Navigation (Col 5-6) */}
           <div className="lg:col-span-2 space-y-4">
             <h4 className="text-sm font-bold uppercase tracking-wider text-white">
@@ -105,7 +96,6 @@ export default function Footer() {
               ))}
             </ul>
           </div>
-
           {/* Column 3: Soluções (Col 7-9) */}
           <div className="lg:col-span-3 space-y-4">
             <h4 className="text-sm font-bold uppercase tracking-wider text-white">
@@ -124,7 +114,6 @@ export default function Footer() {
               ))}
             </ul>
           </div>
-
           {/* Column 4: Contato Rápido (Col 10-12) */}
           <div className="lg:col-span-3 space-y-4">
             <h4 className="text-sm font-bold uppercase tracking-wider text-white">
@@ -157,20 +146,16 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-
         {/* Bottom Bar: Copyright & Back to Top */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>
-             &copy; 2024 - {new Date().getFullYear()} SMARTROOT®. Todos os direitos reservados.
+            &copy; 2024 - {new Date().getFullYear()} SMARTROOT®. Todos os direitos reservados.
           </p>
-
-          <div className="flex items-center gap-6">
-            <Link href="pdfs/pppdp.pdf" className="hover:text-slate-400 transition-colors">
-              Política de Privacidade
-            </Link>
-            <Link href="pdfs/valores.pdf" className="hover:text-slate-400 transition-colors">
-              Declaração de Valores
-            </Link>
+          <div className="flex flex-wrap justify-center items-center gap-6">
+            <Link href="/sobre/" className="hover:text-slate-400 transition-colors">Sobre</Link>
+            <Link href="/contato/" className="hover:text-slate-400 transition-colors">Contato</Link>
+            <Link href="/privacidade/" className="hover:text-slate-400 transition-colors">Política de Privacidade</Link>
+            <a href="/pdfs/valores.pdf" className="hover:text-slate-400 transition-colors">Declaração de Valores</a>
             <button
               onClick={scrollToTop}
               className="flex items-center gap-1 text-slate-400 hover:text-cyan-300 transition-colors focus:outline-none"
@@ -183,6 +168,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-    
   );
 }

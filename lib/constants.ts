@@ -17,18 +17,18 @@ export const SITE_METADATA = {
   tagline: "Tecnologia que Conecta Ideias, Espaços e Pessoas.",
   contactEmail: "contato@smartroot.com.br",
   contactPhone: "(85) 3067-7461",
-  contactAddress: "Rua Monsenhor Bruno, 1137, Sala 1423 - Fortaleza, CE, Brasil",
+  contactAddress: "Rua Monsenhor Bruno, 1153, Sala 1423 - Fortaleza, CE, Brasil",
   workingHours: "Segunda a Sexta, das 09h às 18h",
 };
 
 export const NAVIGATION_LINKS: NavItem[] = [
-  { label: "Início", href: "#hero" },
-  { label: "Soluções", href: "#solucoes" },
-  { label: "Produtos", href: "#produtos" },
-  { label: "Tecnologia", href: "#tecnologia" },
-  { label: "Sobre Nós", href: "#sobre" },
-  { label: "Clientes", href: "#clientes" },
-  { label: "Contato", href: "#contato" },
+  { label: "Início", href: "/#hero" },
+  { label: "Soluções", href: "/#solucoes" },
+  { label: "Produtos", href: "/#produtos" },
+  { label: "Tecnologia", href: "/#tecnologia" },
+  { label: "Sobre Nós", href: "/#sobre" },
+  { label: "Clientes", href: "/#clientes" },
+  { label: "Contato", href: "/#contato" },
 ];
 
 export const HERO_DATA = {
@@ -39,11 +39,11 @@ export const HERO_DATA = {
   socialProof: "Mais de 80 soluções implantadas e sistemas operando em tempo real em múltiplos setores.",
   primaryCTA: {
     label: "Conheça nossas soluções",
-    href: "#solucoes",
+    href: "/#solucoes",
   },
   secondaryCTA: {
     label: "Fale com a SmartRoot",
-    href: "#contato",
+    href: "/#contato",
   },
   featuredCard: {
     tag: "Conheça a SmartRoot",
@@ -533,7 +533,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
 ];
 
 export const SOCIAL_LINKS = [
-  { name: "LinkedIn", href: "https://www.linkedin.com/company/smarroot/", iconName: "Linkedin" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/company/smartrootsh/", iconName: "Linkedin" },
   { name: "Instagram", href: "https://www.instagram.com/smartroot_sh/", iconName: "Instagram" },
   { name: "YouTube", href: "https://www.youtube.com/@smartroot-com-br", iconName: "Youtube" },
   { name: "GitHub", href: "https://github.com/smartroot", iconName: "Github" },

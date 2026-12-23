@@ -1,0 +1,730 @@
+[
+ [
+  "h2",
+  "1. APRESENTAÇÃO"
+ ],
+ [
+  "p",
+  "A SMARTROOT ENGENHARIA DE SOFTWARE E HARDWARE, CNPJ Nº 54.547.535/0001-06, doravante denominada simplesmente SMARTROOT, reconhece a importância da privacidade, da proteção de dados pessoais e da segurança das informações."
+ ],
+ [
+  "p",
+  "Esta Política de Privacidade estabelece os princípios, as diretrizes e as práticas adotadas pela SMARTROOT para o tratamento de dados pessoais no desenvolvimento, fornecimento e manutenção de soluções tecnológicas, serviços de software, hardware, consultoria e integração de sistemas."
+ ],
+ [
+  "p",
+  "O tratamento de dados pessoais realizado pela SMARTROOT observa a Lei Federal nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais (LGPD), bem como as demais normas aplicáveis."
+ ],
+ [
+  "p",
+  "Nosso compromisso é garantir transparência, responsabilidade, segurança e respeito aos direitos dos titulares de dados pessoais."
+ ],
+ [
+  "h2",
+  "2. ABRANGÊNCIA"
+ ],
+ [
+  "p",
+  "Esta Política aplica-se aos dados pessoais tratados pela SMARTROOT no contexto de suas atividades empresariais, incluindo:"
+ ],
+ [
+  "li",
+  "Acesso e utilização do site institucional da SMARTROOT;"
+ ],
+ [
+  "li",
+  "Relacionamento com clientes, fornecedores e parceiros comerciais;"
+ ],
+ [
+  "li",
+  "Prestação de serviços de desenvolvimento e manutenção de software;"
+ ],
+ [
+  "li",
+  "Serviços de consultoria em tecnologia da informação e bancos de dados;"
+ ],
+ [
+  "li",
+  "Soluções de telemetria e monitoramento, incluindo o SmartMeter;"
+ ],
+ [
+  "li",
+  "Soluções de integração de sistemas educacionais, incluindo o SmartMoodle;"
+ ],
+ [
+  "li",
+  "Serviços de suporte técnico, hospedagem, armazenamento e processamento de informações;"
+ ],
+ [
+  "li",
+  "Processos administrativos, comerciais e contratuais."
+ ],
+ [
+  "h2",
+  "3. DEFINIÇÕES"
+ ],
+ [
+  "p",
+  "Para os efeitos desta Política, consideram-se:"
+ ],
+ [
+  "p",
+  "Dado pessoal: informação relacionada a uma pessoa natural identificada ou identificável."
+ ],
+ [
+  "p",
+  "Dado pessoal sensível: informação sobre origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, dados referentes à saúde ou à vida sexual, dados genéticos ou biométricos, conforme definição legal."
+ ],
+ [
+  "p",
+  "Titular: pessoa natural a quem os dados pessoais se referem."
+ ],
+ [
+  "p",
+  "Controlador: pessoa natural ou jurídica responsável pelas decisões referentes ao tratamento de dados pessoais."
+ ],
+ [
+  "p",
+  "Operador: pessoa natural ou jurídica que realiza o tratamento de dados pessoais em nome do controlador."
+ ],
+ [
+  "p",
+  "Tratamento: qualquer operação realizada com dados pessoais, incluindo coleta, acesso, utilização, armazenamento, transmissão, compartilhamento e eliminação."
+ ],
+ [
+  "p",
+  "Encarregado: pessoa indicada para atuar como canal de comunicação entre o controlador, os titulares e a Autoridade Nacional de Proteção de Dados (ANPD), quando aplicável."
+ ],
+ [
+  "h2",
+  "4. PAPEL DA SMARTROOT NO TRATAMENTO DE DADOS"
+ ],
+ [
+  "p",
+  "A SMARTROOT poderá atuar como controladora ou operadora de dados pessoais, dependendo da natureza do serviço prestado."
+ ],
+ [
+  "h3",
+  "4.1. SMARTROOT como controladora"
+ ],
+ [
+  "p",
+  "A SMARTROOT atua como controladora quando determina as finalidades e os meios do tratamento de dados pessoais relacionados às suas próprias atividades empresariais, incluindo:"
+ ],
+ [
+  "li",
+  "Cadastro e relacionamento com clientes;"
+ ],
+ [
+  "li",
+  "Prospecção e relacionamento comercial;"
+ ],
+ [
+  "li",
+  "Gestão de contratos;"
+ ],
+ [
+  "li",
+  "Atendimento e suporte;"
+ ],
+ [
+  "li",
+  "Comunicação institucional;"
+ ],
+ [
+  "li",
+  "Gestão de fornecedores e parceiros;"
+ ],
+ [
+  "li",
+  "Administração de seus sistemas e ambientes corporativos."
+ ],
+ [
+  "h3",
+  "4.2. SMARTROOT como operadora"
+ ],
+ [
+  "p",
+  "A SMARTROOT poderá atuar como operadora quando realizar o tratamento de dados pessoais em nome de seus clientes, conforme suas instruções e os contratos estabelecidos."
+ ],
+ [
+  "p",
+  "Nessas situações, o cliente será, em regra, o controlador responsável por definir as finalidades e as condições do tratamento."
+ ],
+ [
+  "p",
+  "Essa condição poderá ocorrer, por exemplo, na prestação dos serviços SmartMeter e SmartMoodle, quando a SMARTROOT processar informações em nome de condomínios, empresas ou instituições de ensino."
+ ],
+ [
+  "p",
+  "As responsabilidades específicas das partes serão estabelecidas nos respectivos contratos de prestação de serviços e instrumentos de proteção de dados."
+ ],
+ [
+  "h2",
+  "5. DADOS PESSOAIS QUE PODERÃO SER TRATADOS"
+ ],
+ [
+  "p",
+  "A natureza dos dados tratados dependerá do relacionamento estabelecido com a SMARTROOT e dos serviços contratados."
+ ],
+ [
+  "h3",
+  "5.1. Dados cadastrais e de identificação"
+ ],
+ [
+  "li",
+  "Nome completo;"
+ ],
+ [
+  "li",
+  "CPF ou outro documento de identificação, quando necessário;"
+ ],
+ [
+  "li",
+  "Endereço;"
+ ],
+ [
+  "li",
+  "Telefone;"
+ ],
+ [
+  "li",
+  "Endereço de e-mail;"
+ ],
+ [
+  "li",
+  "Informações profissionais;"
+ ],
+ [
+  "li",
+  "Dados de representantes legais e contatos comerciais."
+ ],
+ [
+  "h3",
+  "5.2. Dados de acesso e utilização dos sistemas"
+ ],
+ [
+  "li",
+  "Identificadores de usuários;"
+ ],
+ [
+  "li",
+  "Credenciais de autenticação, armazenadas conforme mecanismos de segurança aplicáveis;"
+ ],
+ [
+  "li",
+  "Registros de acesso;"
+ ],
+ [
+  "li",
+  "Endereços IP;"
+ ],
+ [
+  "li",
+  "Data e horário de utilização;"
+ ],
+ [
+  "li",
+  "Informações sobre dispositivos e navegadores;"
+ ],
+ [
+  "li",
+  "Registros de atividades e operações realizadas nos sistemas."
+ ],
+ [
+  "h3",
+  "5.3. Dados acadêmicos"
+ ],
+ [
+  "p",
+  "No contexto de soluções de integração educacional, poderão ser tratados:"
+ ],
+ [
+  "li",
+  "Identificação de alunos, professores e tutores;"
+ ],
+ [
+  "li",
+  "Informações sobre cursos, turmas e disciplinas;"
+ ],
+ [
+  "li",
+  "Matrículas e vínculos acadêmicos;"
+ ],
+ [
+  "li",
+  "Registros de participação;"
+ ],
+ [
+  "li",
+  "Informações relacionadas às atividades educacionais;"
+ ],
+ [
+  "li",
+  "Dados necessários à integração entre sistemas institucionais e ambientes virtuais de aprendizagem."
+ ],
+ [
+  "h3",
+  "5.4. Dados de telemetria e monitoramento"
+ ],
+ [
+  "p",
+  "No contexto do SmartMeter, poderão ser processadas informações relacionadas ao monitoramento de instalações, equipamentos e ambientes, incluindo:"
+ ],
+ [
+  "li",
+  "Medições de consumo de água e energia;"
+ ],
+ [
+  "li",
+  "Temperatura e umidade;"
+ ],
+ [
+  "li",
+  "Vibração;"
+ ],
+ [
+  "li",
+  "Informações de sensores de fumaça, gases e sistemas de detecção de incêndio;"
+ ],
+ [
+  "li",
+  "Registros temporais das medições;"
+ ],
+ [
+  "li",
+  "Identificação de dispositivos, módulos e instalações."
+ ],
+ [
+  "p",
+  "As informações de telemetria não são necessariamente dados pessoais. Entretanto, quando associadas ou associáveis a pessoas naturais, unidades residenciais identificáveis, usuários ou responsáveis, serão tratadas de acordo com a LGPD."
+ ],
+ [
+  "h3",
+  "5.5. Dados sensíveis"
+ ],
+ [
+  "p",
+  "A SMARTROOT não busca coletar dados pessoais sensíveis para suas atividades comerciais ordinárias. Caso algum serviço exija o tratamento dessa categoria de dados, ele deverá ocorrer somente quando houver fundamento legal adequado, finalidade legítima e medidas específicas de proteção."
+ ],
+ [
+  "h2",
+  "6. FINALIDADES DO TRATAMENTO"
+ ],
+ [
+  "p",
+  "Os dados pessoais poderão ser tratados para as seguintes finalidades:"
+ ],
+ [
+  "li",
+  "Identificar e cadastrar clientes, fornecedores e parceiros;"
+ ],
+ [
+  "li",
+  "Elaborar propostas comerciais e contratos;"
+ ],
+ [
+  "li",
+  "Executar serviços contratados;"
+ ],
+ [
+  "li",
+  "Desenvolver, operar e manter sistemas e aplicações;"
+ ],
+ [
+  "li",
+  "Realizar integrações entre plataformas tecnológicas;"
+ ],
+ [
+  "li",
+  "Armazenar, processar e transmitir informações;"
+ ],
+ [
+  "li",
+  "Monitorar equipamentos e instalações;"
+ ],
+ [
+  "li",
+  "Prestar suporte técnico;"
+ ],
+ [
+  "li",
+  "Garantir a disponibilidade, integridade e segurança dos serviços;"
+ ],
+ [
+  "li",
+  "Cumprir obrigações legais e regulatórias;"
+ ],
+ [
+  "li",
+  "Exercer direitos em processos judiciais, administrativos ou arbitrais;"
+ ],
+ [
+  "li",
+  "Realizar comunicações relacionadas aos serviços;"
+ ],
+ [
+  "li",
+  "Aprimorar produtos, serviços e soluções tecnológicas."
+ ],
+ [
+  "p",
+  "A SMARTROOT não utilizará dados pessoais para finalidades incompatíveis com aquelas informadas ao titular ou definidas pelo controlador responsável."
+ ],
+ [
+  "h2",
+  "7. BASES LEGAIS DO TRATAMENTO"
+ ],
+ [
+  "p",
+  "O tratamento de dados pessoais será fundamentado em uma ou mais das hipóteses legais previstas na LGPD, conforme a finalidade e a natureza de cada operação. Entre as principais bases legais aplicáveis estão:"
+ ],
+ [
+  "li",
+  "Consentimento do titular;"
+ ],
+ [
+  "li",
+  "Cumprimento de obrigação legal ou regulatória;"
+ ],
+ [
+  "li",
+  "Execução de contrato ou procedimentos preliminares relacionados a contrato;"
+ ],
+ [
+  "li",
+  "Exercício regular de direitos em processos judiciais, administrativos ou arbitrais;"
+ ],
+ [
+  "li",
+  "Proteção da vida ou da incolumidade física, quando aplicável;"
+ ],
+ [
+  "li",
+  "Legítimo interesse, observados os direitos e as liberdades fundamentais dos titulares;"
+ ],
+ [
+  "li",
+  "Demais hipóteses legalmente autorizadas."
+ ],
+ [
+  "p",
+  "A SMARTROOT não considera o consentimento como fundamento obrigatório para todas as operações de tratamento, uma vez que a LGPD estabelece diferentes bases legais."
+ ],
+ [
+  "h2",
+  "8. COMPARTILHAMENTO DE DADOS"
+ ],
+ [
+  "p",
+  "A SMARTROOT poderá compartilhar dados pessoais estritamente quando necessário para a execução de suas atividades e finalidades legítimas, incluindo:"
+ ],
+ [
+  "li",
+  "Clientes e instituições contratantes;"
+ ],
+ [
+  "li",
+  "Fornecedores de infraestrutura tecnológica;"
+ ],
+ [
+  "li",
+  "Provedores de hospedagem e armazenamento;"
+ ],
+ [
+  "li",
+  "Serviços de comunicação e envio de mensagens;"
+ ],
+ [
+  "li",
+  "Prestadores de serviços de suporte e manutenção;"
+ ],
+ [
+  "li",
+  "Parceiros responsáveis por integrações tecnológicas;"
+ ],
+ [
+  "li",
+  "Autoridades públicas, mediante obrigação ou determinação legal."
+ ],
+ [
+  "p",
+  "O compartilhamento deverá observar a finalidade do tratamento, a necessidade de acesso e os requisitos de segurança e confidencialidade."
+ ],
+ [
+  "p",
+  "A SMARTROOT não comercializa dados pessoais como atividade econômica."
+ ],
+ [
+  "h2",
+  "9. ARMAZENAMENTO E RETENÇÃO DOS DADOS"
+ ],
+ [
+  "p",
+  "Os dados pessoais poderão ser armazenados em ambientes próprios ou de terceiros contratados, incluindo servidores, bancos de dados, plataformas de hospedagem e serviços de armazenamento em nuvem. A retenção ocorrerá pelo período necessário para cumprir as finalidades do tratamento, respeitando:"
+ ],
+ [
+  "li",
+  "Os prazos contratuais;"
+ ],
+ [
+  "li",
+  "As obrigações legais e regulatórias;"
+ ],
+ [
+  "li",
+  "Os prazos prescricionais aplicáveis;"
+ ],
+ [
+  "li",
+  "A necessidade de exercício regular de direitos;"
+ ],
+ [
+  "li",
+  "As hipóteses legais de conservação de dados previstas na LGPD."
+ ],
+ [
+  "p",
+  "Encerrada a finalidade do tratamento, os dados serão eliminados ou anonimizados, observadas as possibilidades legais de conservação."
+ ],
+ [
+  "h2",
+  "10. SEGURANÇA DA INFORMAÇÃO"
+ ],
+ [
+  "p",
+  "A SMARTROOT adota ou deverá adotar medidas técnicas e administrativas destinadas a proteger os dados pessoais contra acessos não autorizados, perdas, alterações, destruição, divulgação indevida ou qualquer forma de tratamento inadequado ou ilícito. Entre as medidas de segurança aplicáveis aos seus ambientes tecnológicos estão:"
+ ],
+ [
+  "li",
+  "Controle de acesso e autenticação de usuários;"
+ ],
+ [
+  "li",
+  "Gerenciamento de permissões;"
+ ],
+ [
+  "li",
+  "Proteção de credenciais e informações de autenticação;"
+ ],
+ [
+  "li",
+  "Utilização de mecanismos de criptografia, quando aplicável;"
+ ],
+ [
+  "li",
+  "Registros de eventos e atividades dos sistemas;"
+ ],
+ [
+  "li",
+  "Procedimentos de backup e recuperação;"
+ ],
+ [
+  "li",
+  "Atualização e manutenção dos ambientes tecnológicos;"
+ ],
+ [
+  "li",
+  "Monitoramento de disponibilidade e segurança;"
+ ],
+ [
+  "li",
+  "Adoção de procedimentos de confidencialidade;"
+ ],
+ [
+  "li",
+  "Controle de acesso a bancos de dados e infraestrutura."
+ ],
+ [
+  "p",
+  "As medidas de proteção serão proporcionais à natureza das informações, às características dos serviços e aos riscos envolvidos."
+ ],
+ [
+  "h2",
+  "11. COOKIES E TECNOLOGIAS DE RASTREAMENTO"
+ ],
+ [
+  "p",
+  "O site institucional da SMARTROOT poderá utilizar cookies e tecnologias semelhantes para:"
+ ],
+ [
+  "li",
+  "Garantir o funcionamento adequado do site;"
+ ],
+ [
+  "li",
+  "Armazenar preferências de navegação;"
+ ],
+ [
+  "li",
+  "Melhorar a experiência de utilização;"
+ ],
+ [
+  "li",
+  "Obter informações estatísticas de acesso;"
+ ],
+ [
+  "li",
+  "Apoiar ações de divulgação e marketing, quando aplicável."
+ ],
+ [
+  "p",
+  "Quando necessário, o titular será informado sobre a utilização dessas tecnologias e poderá gerenciar suas preferências, observadas as características de cada categoria de cookie."
+ ],
+ [
+  "h2",
+  "12. TRANSFERÊNCIA INTERNACIONAL DE DADOS"
+ ],
+ [
+  "p",
+  "A SMARTROOT poderá utilizar serviços de infraestrutura, hospedagem, armazenamento ou processamento de dados disponibilizados por fornecedores localizados fora do Brasil. Quando houver transferência internacional de dados pessoais, a operação deverá observar os requisitos previstos na LGPD e na regulamentação aplicável da ANPD, incluindo a adoção de mecanismos jurídicos adequados para garantir a proteção dos dados transferidos."
+ ],
+ [
+  "h2",
+  "13. DIREITOS DOS TITULARES"
+ ],
+ [
+  "p",
+  "Nos termos do artigo 18 da LGPD, os titulares poderão solicitar, conforme aplicável:"
+ ],
+ [
+  "li",
+  "Confirmação da existência de tratamento;"
+ ],
+ [
+  "li",
+  "Acesso aos dados pessoais;"
+ ],
+ [
+  "li",
+  "Correção de dados incompletos, inexatos ou desatualizados;"
+ ],
+ [
+  "li",
+  "Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a legislação;"
+ ],
+ [
+  "li",
+  "Portabilidade dos dados, observada a regulamentação aplicável;"
+ ],
+ [
+  "li",
+  "Eliminação dos dados tratados com consentimento, ressalvadas as hipóteses legais de conservação;"
+ ],
+ [
+  "li",
+  "Informação sobre entidades públicas e privadas com as quais os dados foram compartilhados;"
+ ],
+ [
+  "li",
+  "Informação sobre a possibilidade de não fornecer consentimento e suas consequências;"
+ ],
+ [
+  "li",
+  "Revogação do consentimento;"
+ ],
+ [
+  "li",
+  "Oposição ao tratamento, quando cabível;"
+ ],
+ [
+  "li",
+  "Demais direitos previstos na legislação."
+ ],
+ [
+  "p",
+  "As solicitações serão analisadas e respondidas nos prazos e condições estabelecidos pela legislação aplicável. Quando a SMARTROOT atuar como operadora, as solicitações relacionadas aos dados sob responsabilidade do cliente controlador poderão ser encaminhadas a este, com a colaboração da SMARTROOT, conforme o contrato e a legislação."
+ ],
+ [
+  "h2",
+  "14. INCIDENTES DE SEGURANÇA"
+ ],
+ [
+  "p",
+  "A SMARTROOT manterá procedimentos para identificar, avaliar, registrar e tratar incidentes de segurança que possam envolver dados pessoais. Quando um incidente puder ocasionar risco ou dano relevante aos titulares, serão adotadas as providências necessárias, incluindo a comunicação ao controlador responsável, quando a SMARTROOT atuar como operadora, e a comunicação à ANPD e aos titulares, quando legalmente exigida. As comunicações observarão os prazos e os requisitos estabelecidos pela regulamentação da ANPD."
+ ],
+ [
+  "h2",
+  "15. DADOS DE CRIANÇAS E ADOLESCENTES"
+ ],
+ [
+  "p",
+  "Em serviços destinados a instituições de ensino, a SMARTROOT poderá realizar operações técnicas envolvendo dados pessoais de crianças e adolescentes, sempre conforme as instruções do controlador responsável e a legislação aplicável. O tratamento deverá observar o melhor interesse da criança e do adolescente, com as salvaguardas legais pertinentes. A SMARTROOT não utilizará esses dados para finalidades incompatíveis com o serviço educacional contratado."
+ ],
+ [
+  "h2",
+  "16. RESPONSABILIDADES DOS CLIENTES"
+ ],
+ [
+  "p",
+  "Quando a SMARTROOT atuar como operadora, caberá ao cliente controlador, entre outras responsabilidades:"
+ ],
+ [
+  "li",
+  "Definir as finalidades e as bases legais do tratamento;"
+ ],
+ [
+  "li",
+  "Garantir a legitimidade da coleta dos dados;"
+ ],
+ [
+  "li",
+  "Disponibilizar informações adequadas aos titulares;"
+ ],
+ [
+  "li",
+  "Definir os prazos de retenção;"
+ ],
+ [
+  "li",
+  "Atender às solicitações dos titulares, com o apoio da SMARTROOT quando necessário;"
+ ],
+ [
+  "li",
+  "Fornecer instruções legítimas e documentadas para o tratamento;"
+ ],
+ [
+  "li",
+  "Garantir que o compartilhamento dos dados com a SMARTROOT esteja juridicamente fundamentado."
+ ],
+ [
+  "p",
+  "A SMARTROOT compromete-se a tratar os dados conforme as instruções contratuais legítimas e a legislação aplicável."
+ ],
+ [
+  "h2",
+  "17. ALTERAÇÕES DESTA POLÍTICA"
+ ],
+ [
+  "p",
+  "Esta Política poderá ser atualizada periodicamente para refletir alterações na legislação, nas práticas de tratamento de dados, nas tecnologias utilizadas ou nos serviços oferecidos pela SMARTROOT. A versão atualizada será disponibilizada nos canais institucionais da empresa, acompanhada da respectiva data de revisão."
+ ],
+ [
+  "h2",
+  "18. CONTATO E SOLICITAÇÕES SOBRE DADOS PESSOAIS"
+ ],
+ [
+  "p",
+  "Para esclarecimentos, solicitações ou exercício de direitos relacionados à proteção de dados pessoais, os titulares poderão entrar em contato com a SMARTROOT por meio do seguinte canal: SMARTROOT ENGENHARIA DE SOFTWARE E HARDWARE"
+ ],
+ [
+  "p",
+  "Site: https://smartroot.com.br"
+ ],
+ [
+  "p",
+  "E-mail para assuntos relacionados à privacidade: dpo@smartroot.com.br"
+ ],
+ [
+  "p",
+  "Endereço: rua Monsenhor Bruno, 1153, sala 1423, Aldeota, Fortaleza, Ceará, 60.115-191"
+ ],
+ [
+  "p",
+  "Encarregado pelo tratamento de dados pessoais: Roberto Ribeiro de Almeida"
+ ],
+ [
+  "p",
+  "As solicitações serão tratadas de acordo com a LGPD e com os procedimentos internos aplicáveis."
+ ]
+]

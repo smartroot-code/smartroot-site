@@ -132,10 +132,18 @@ export default function Contact() {
                       Telefone &amp; WhatsApp
                     </h4>
                     <a
-                      href={`tel:${SITE_METADATA.contactPhone.replace(/\D/g, "")}`}
+                      href={`tel:+55${SITE_METADATA.contactPhone.replace(/\D/g, "")}`}
                       className="text-base font-semibold text-slate-900 hover:text-primary transition-colors block mt-0.5"
                     >
                       {SITE_METADATA.contactPhone}
+                    </a>
+                    <a
+                      href={`https://wa.me/55${SITE_METADATA.contactPhone.replace(/\D/g, "")}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm font-semibold text-emerald-700 hover:underline block mt-0.5"
+                    >
+                      Conversar no WhatsApp
                     </a>
                     <span className="text-xs text-slate-500">
                       Atendimento técnico e comercial
@@ -214,7 +222,7 @@ export default function Contact() {
                     </label>
                     <Input
                       id="name"
-                      placeholder="Ex: Carlos Silva"
+                      placeholder="Nome"
                       {...register("name")}
                       aria-invalid={errors.name ? "true" : "false"}
                     />
@@ -248,7 +256,7 @@ export default function Contact() {
                     <Input
                       id="email"
                       type="email"
-                      placeholder="carlos@empresa.com.br"
+                      placeholder="e-mail"
                       {...register("email")}
                       aria-invalid={errors.email ? "true" : "false"}
                     />

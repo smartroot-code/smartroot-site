@@ -1,0 +1,8 @@
+{
+  "name": "smartroot",
+  "version": "1.0.0",
+  "serverInfo": { "name": "smartroot", "version": "1.0.0" },
+  "description": "Informações sobre produtos, serviços e contato da SmartRoot.",
+  "transport": { "type": "streamable-http", "endpoint": "https://smartroot.com.br/mcp.php" },
+  "capabilities": { "tools": {} }
+}

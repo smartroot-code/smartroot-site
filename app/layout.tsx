@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
-import "./globals.css";
+import './globals.css';
 import { SITE_METADATA } from "@/lib/constants";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -16,6 +16,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://smartroot.com.br"),
+  alternates: { canonical: "./" },
   title: SITE_METADATA.title,
   description: SITE_METADATA.description,
   keywords: [
@@ -60,6 +61,44 @@ export const metadata: Metadata = {
   },
 };
 
+const ORGANIZATION_ID = "https://smartroot.com.br/#organization";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": ORGANIZATION_ID,
+      name: "SmartRoot",
+      url: "https://smartroot.com.br/",
+      description: SITE_METADATA.description,
+      email: "contato@smartroot.com.br",
+      telephone: "+55-85-3067-7461",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Rua Monsenhor Bruno, 1153, Sala 1423",
+        addressLocality: "Fortaleza",
+        addressRegion: "CE",
+        addressCountry: "BR",
+      },
+      sameAs: [
+        "https://www.linkedin.com/company/smartrootsh/",
+        "https://www.instagram.com/smartroot_sh/",
+        "https://www.youtube.com/@smartroot-com-br",
+        "https://github.com/smartroot",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://smartroot.com.br/#website",
+      url: "https://smartroot.com.br/",
+      name: "SmartRoot",
+      inLanguage: "pt-BR",
+      publisher: { "@id": ORGANIZATION_ID },
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -68,10 +107,20 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={`${plusJakartaSans.variable} scroll-smooth`}>
       <body className="min-h-screen flex flex-col font-sans bg-white text-slate-900">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
+
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />
         <Analytics />
+
+        {/* Ferramentas WebMCP (public/webmcp.js) */}
+        <Script src="/webmcp.js" strategy="afterInteractive" />
 
         {/* Zoho Desk Feedback Widget */}
         <Script

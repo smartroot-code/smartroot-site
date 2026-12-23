@@ -63,7 +63,7 @@ export default function About() {
                 </Link>
               </Button>
               <Button asChild variant="outline" size="default">
-                <Link href="#contato">Fale com a Diretoria</Link>
+                <Link href="/contato/">Fale com a Diretoria</Link>
               </Button>
             </div>
           </motion.div>
